@@ -69,12 +69,19 @@
 
 ---
 
-### 📊 GitHub stats
+### 🔭 What I'm up to
 
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=dishantkkk&show_icons=true&count_private=true&hide_border=true&theme=tokyonight" alt="GitHub stats"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dishantkkk&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages"/>
-</p>
+- 🏦 Building backend services at **JPMorganChase**: Java, Spring Boot, Kafka and AWS EKS
+- 🤖 Building **AI agents for developers** that automate everyday engineering work
+- 🎥 Explaining how everyday tech really works on my YouTube channel **[Tech Behind It](https://www.youtube.com/@techbehindittv)**
+
+### 🎬 Latest video
+
+<a href="https://www.youtube.com/watch?v=tETPPZ4eWQM">
+  <img src="https://img.youtube.com/vi/tETPPZ4eWQM/hqdefault.jpg" width="360" alt="How UPI Actually Moves Your Money"/>
+</a>
+
+**[How UPI Actually Moves Your Money (A Backend Engineer Explains)](https://www.youtube.com/watch?v=tETPPZ4eWQM)**: the full journey of ₹20, from QR scan to the shopkeeper's bank.
 
 ---
 
