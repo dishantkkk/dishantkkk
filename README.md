@@ -1,94 +1,81 @@
-# 👋 Hi, I'm Dishant Kumar Kushwaha!
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/dishantkkk)
-[![GitHub Followers](https://img.shields.io/github/followers/dishantkkk?style=social)](https://github.com/dishantkkk)
-[![Gmail](https://img.shields.io/badge/Gmail-dishantkushwaha71@gmail.com-red?style=flat-square&logo=gmail)](mailto:dishantkushwaha71@gmail.com)
-
----
-
-🚀 **Backend Engineer | Java + Spring Boot | Microservices | Cloud-Native Dev | DSA Enthusiast**
-
----
-
-## 🧑‍💻 About Me
-
-I’m a **Senior Software Development Engineer** passionate about building clean, scalable, and cloud-native backend systems. My journey so far includes designing distributed services, deploying them in production at scale, and continuously learning to become a better engineer every day.
-
-- 👨‍💼 Backend Developer | Cloud Enthusiast | DevOps Curious
-- 🧠 Focused on **Java**, **Spring Boot**, **Microservices**, and **System Design**
-- 🛠️ Cloud Migration — led successful migration to **AKS**
-- 💡 Always learning and sharing about **DSA**, **Architecture**, and **Backend patterns**
-- 🎯 Currently exploring: Kubernetes, Kafka, Redis, and System Monitoring
-- 🧩 Interests: Chess ♟️, Cricket 🏏, Coding Challenges 💻
-
----
-
-## 🔧 Tech Stack & Tools
-
-### 💻 Languages  
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-### 🧱 Frameworks  
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
-
-### ☁️ Cloud & DevOps  
-![Azure](https://img.shields.io/badge/Azure-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-
-### 🛠️ Tools  
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-
----
-
-## 🚀 Featured Projects
-
-### 📊 [SaaS CRM + Billing Platform with AI](https://github.com/orgs/SaaS-CRM-Billing-Platform-with-AI/repositories) *(Work in Progress)*
-> Microservices-based CRM and Invoice Management Platform with AI integrations
-
-### ✅ [Task Management Backend](https://github.com/dishantkkk/task-management-backend)
-> Spring Boot, JWT Auth, Redis Scheduler, Role-based Admin Panel
-
-### 🎨 [Task Management UI](https://github.com/dishantkkk/task-management-api)
-> React + Tailwind CSS Frontend with animations, filtering, and task dashboards
-
----
-
-## 📊 GitHub Stats
+<h1 align="center">Hi, I'm Dishant 👋</h1>
+<h3 align="center">Backend Engineer · Java · Spring Boot · Kafka · AWS EKS · Kubernetes</h3>
+<p align="center">Software Engineer 2 @ JPMorganChase, Bengaluru · building fast, reliable systems and AI agents that do the boring work.</p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dishantkkk&show_icons=true&theme=default&count_private=true&hide=stars" alt="Dishant's GitHub Stats" />
-  <br />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dishantkkk&theme=default" alt="GitHub Streak" />
+  <a href="https://dishantkkk.vercel.app"><img src="https://img.shields.io/badge/Portfolio-dishantkkk.vercel.app-0A0F1E?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/dishantkkk"><img src="https://img.shields.io/badge/LinkedIn-dishantkkk-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.youtube.com/@techbehindittv"><img src="https://img.shields.io/badge/YouTube-Tech_Behind_It-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
+  <a href="mailto:dishantkushwaha71@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
 ---
 
-## 🎯 2025 Goals
+### 🧑‍💻 About me
 
-- ✅ Contribute to open source regularly
-- 🔁 Solve 300+ DSA problems (LeetCode + GFG)
-- 🧠 Master Kafka, Redis, and Prometheus
-- ☁️ Expand cloud architecture skills
-- 🚀 Build and deploy 3 production-grade side projects
-
----
-
-## 📫 Let's Connect
-
-- 📧 Email: [dishantkushwaha71@gmail.com](mailto:dishantkushwaha71@gmail.com)
-- 🔗 LinkedIn: [linkedin.com/in/dishantkkk](https://www.linkedin.com/in/dishantkkk)
-- 💻 GitHub: [github.com/dishantkkk](https://github.com/dishantkkk)
+- 🏦 **Software Engineer 2 at JPMorganChase.** I own Java/Spring Boot services end to end on AWS EKS, and have shipped two internal products as the sole developer.
+- ⚡ I build REST APIs that meet strict latency SLAs (300–500 ms), event-driven systems on **Kafka**, and caching/scheduling with **Redis** and **ShedLock**.
+- 🤖 I build **AI agents for developer productivity**, like one that fixes security vulnerabilities, re-scans, deploys and tests on its own.
+- ☁️ Previously at **Brillio**, where I led a migration of Kafka-based Java apps to **Azure AKS**, and at **Cognizant**.
+- 🎥 I explain the tech behind everyday apps (UPI, Instagram…) on my YouTube channel **[Tech Behind It](https://www.youtube.com/@techbehindittv)**.
 
 ---
 
-> *“Code is like humor. When you have to explain it, it’s bad.”* – **Cory House**
+### 🛠️ Tech I use
+
+**Backend:**
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Spring Cloud](https://img.shields.io/badge/Spring_Cloud-6DB33F?style=flat-square&logo=spring&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
+![Hibernate](https://img.shields.io/badge/JPA_/_Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+
+**Data & messaging:**
+![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
+
+**Cloud & DevOps:**
+![AWS](https://img.shields.io/badge/AWS_EKS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure_AKS-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+**Observability & quality:**
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![Elastic](https://img.shields.io/badge/ELK-005571?style=flat-square&logo=elastic&logoColor=white)
+![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white)
+![JMeter](https://img.shields.io/badge/JMeter-D22128?style=flat-square&logo=apachejmeter&logoColor=white)
 
 ---
 
-_Thanks for visiting! Let’s connect and collaborate._ ✨
+### 🚀 Featured projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| **[SaaS CRM, Invoicing & Billing Platform](https://github.com/dishantkkk/gateway-service)** | Microservices backend: config server, service discovery, API gateway with JWT auth, auth and user services | Java 21 · Spring Boot 3 · Spring Cloud · Eureka · MySQL |
+| **[Task Management System](https://github.com/dishantkkk/task-management-backend)** ([UI](https://github.com/dishantkkk/task-management-ui)) | Production-style task app with JWT auth, email verification, admin panel, Kafka-Avro events, Redis + ShedLock scheduling, CI/CD and full observability | Spring Boot 3 · Kafka · Redis · React · Jenkins · K8s · Prometheus/Grafana/ELK |
+| **[Microservices E-commerce](https://github.com/dishantkkk/microservices-ecommerce)** | Product, order, inventory and notification services behind an API gateway, with Feign, Resilience4j circuit breaker, RabbitMQ events and Zipkin tracing | Spring Cloud · OAuth2 · MongoDB · MySQL · RabbitMQ · Zipkin |
+| **[Spring Security JWT Auth](https://github.com/dishantkkk/AuthenticatedApp)** | Login and registration API with RSA-signed JWTs and role-based access (USER/ADMIN) | Spring Boot 3 · Spring Security 6 · OAuth2 Resource Server |
+| **[Blog Platform API](https://github.com/dishantkkk/blog-app-api)** ([UI](https://github.com/dishantkkk/blog-app-ui)) | Blogging REST API with users, posts, categories, comments, image upload, JWT auth and Swagger docs | Spring Boot · Spring Security · JPA · MySQL · React |
+
+---
+
+### 📊 GitHub stats
+
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=dishantkkk&show_icons=true&count_private=true&hide_border=true&theme=tokyonight" alt="GitHub stats"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dishantkkk&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages"/>
+</p>
+
+---
+
+<p align="center">💬 Happy to talk about backend engineering, system design, Kafka or building with AI. Reach out on <a href="https://www.linkedin.com/in/dishantkkk">LinkedIn</a>.</p>
