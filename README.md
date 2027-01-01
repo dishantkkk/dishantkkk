@@ -1,11 +1,16 @@
+<p align="center">
+  <img src="assets/banner.png" width="100%" alt="I build backends. My duck finds bugs. A yellow duck in a green detective hat."/>
+</p>
+
 <h1 align="center">Hi, I'm Dishant 👋</h1>
-<h3 align="center">Backend Engineer · Java · Spring Boot · Kafka · AWS EKS · Kubernetes</h3>
-<p align="center">Software Engineer 2 @ JPMorganChase, Bengaluru · building fast, reliable systems and AI agents that do the boring work.</p>
+<h3 align="center">Software Engineer 2 @ JPMorganChase · Java · Spring Boot · Kafka · AWS · Kubernetes</h3>
+<p align="center">I build backends and AI agents, and explain everyday apps with jokes on <a href="https://www.youtube.com/channel/UCyECjAlrcWK0CksQx-8idmw">Dishant in Beta</a>.<br/><i>Always a work in progress.</i></p>
 
 <p align="center">
   <a href="https://dishantkkk.vercel.app"><img src="https://img.shields.io/badge/Portfolio-dishantkkk.vercel.app-0A0F1E?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/dishantkkk"><img src="https://img.shields.io/badge/LinkedIn-dishantkkk-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://www.youtube.com/@techbehindittv"><img src="https://img.shields.io/badge/YouTube-Tech_Behind_It-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
+  <a href="https://www.youtube.com/channel/UCyECjAlrcWK0CksQx-8idmw"><img src="https://img.shields.io/badge/YouTube-Dishant_in_Beta-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
+  <a href="https://www.instagram.com/dishantinbeta"><img src="https://img.shields.io/badge/Instagram-dishantinbeta-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
   <a href="mailto:dishantkushwaha71@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
@@ -14,10 +19,10 @@
 ### 🧑‍💻 About me
 
 - 🏦 **Software Engineer 2 at JPMorganChase.** I own Java/Spring Boot services end to end on AWS EKS, and have shipped two internal products as the sole developer.
-- ⚡ I build REST APIs that meet strict latency SLAs (300–500 ms), event-driven systems on **Kafka**, and caching/scheduling with **Redis** and **ShedLock**.
-- 🤖 I build **AI agents for developer productivity**, like one that fixes security vulnerabilities, re-scans, deploys and tests on its own.
+- ⚡ I build REST APIs designed around 300–500 ms response times, event-driven systems on **Kafka**, and caching/scheduling with **Redis** and **ShedLock**.
+- 🤖 I build **AI agents for developers** that take over repetitive, multi-step work.
 - ☁️ Previously at **Brillio**, where I led a migration of Kafka-based Java apps to **Azure AKS**, and at **Cognizant**.
-- 🎥 I explain the tech behind everyday apps (UPI, Instagram…) on my YouTube channel **[Tech Behind It](https://www.youtube.com/@techbehindittv)**.
+- 🎥 I make funny videos on what really happens when you tap Pay, Like or Order, on **[Dishant in Beta](https://www.youtube.com/channel/UCyECjAlrcWK0CksQx-8idmw)**.
 
 ---
 
@@ -61,7 +66,7 @@
 
 | Project | What it is | Stack |
 |---|---|---|
-| **[SaaS CRM, Invoicing & Billing Platform](https://github.com/dishantkkk/gateway-service)** | Microservices backend: config server, service discovery, API gateway with JWT auth, auth and user services | Java 21 · Spring Boot 3 · Spring Cloud · Eureka · MySQL |
+| **[SaaS CRM and Billing Platform](https://github.com/dishantkkk/gateway-service)** *(in progress)* | The foundation so far: config server, service discovery, API gateway with JWT auth, auth and user services. CRM and billing come next | Java 21 · Spring Boot 3 · Spring Cloud · Eureka · MySQL |
 | **[Task Management System](https://github.com/dishantkkk/task-management-backend)** ([UI](https://github.com/dishantkkk/task-management-ui)) | Production-style task app with JWT auth, email verification, admin panel, Kafka-Avro events, Redis + ShedLock scheduling, CI/CD and full observability | Spring Boot 3 · Kafka · Redis · React · Jenkins · K8s · Prometheus/Grafana/ELK |
 | **[Microservices E-commerce](https://github.com/dishantkkk/microservices-ecommerce)** | Product, order, inventory and notification services behind an API gateway, with Feign, Resilience4j circuit breaker, RabbitMQ events and Zipkin tracing | Spring Cloud · OAuth2 · MongoDB · MySQL · RabbitMQ · Zipkin |
 | **[Spring Security JWT Auth](https://github.com/dishantkkk/AuthenticatedApp)** | Login and registration API with RSA-signed JWTs and role-based access (USER/ADMIN) | Spring Boot 3 · Spring Security 6 · OAuth2 Resource Server |
@@ -69,19 +74,11 @@
 
 ---
 
-### 🔭 What I'm up to
+### 🎬 Latest videos
 
-- 🏦 Building backend services at **JPMorganChase**: Java, Spring Boot, Kafka and AWS EKS
-- 🤖 Building **AI agents for developers** that automate everyday engineering work
-- 🎥 Explaining how everyday tech really works on my YouTube channel **[Tech Behind It](https://www.youtube.com/@techbehindittv)**
-
-### 🎬 Latest video
-
-<a href="https://www.youtube.com/watch?v=tETPPZ4eWQM">
-  <img src="https://img.youtube.com/vi/tETPPZ4eWQM/hqdefault.jpg" width="360" alt="How UPI Actually Moves Your Money"/>
-</a>
-
-**[How UPI Actually Moves Your Money (A Backend Engineer Explains)](https://www.youtube.com/watch?v=tETPPZ4eWQM)**: the full journey of ₹20, from QR scan to the shopkeeper's bank.
+| [<img src="https://img.youtube.com/vi/QBBhLjPzjq4/mqdefault.jpg" width="260" alt="How Blinkit Delivers So Fast"/>](https://www.youtube.com/watch?v=QBBhLjPzjq4) | [<img src="https://img.youtube.com/vi/wljQVRLyKkE/mqdefault.jpg" width="260" alt="I Accidentally Liked My Crush's Old Photo"/>](https://www.youtube.com/watch?v=wljQVRLyKkE) | [<img src="https://img.youtube.com/vi/tETPPZ4eWQM/mqdefault.jpg" width="260" alt="What Really Happens When You Pay Using UPI?"/>](https://www.youtube.com/watch?v=tETPPZ4eWQM) |
+|:---:|:---:|:---:|
+| How Blinkit Delivers So Fast | I Liked My Crush's Old Photo | What Happens When You Pay Using UPI |
 
 ---
 
