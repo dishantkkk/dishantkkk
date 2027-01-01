@@ -66,6 +66,7 @@
 
 | Project | What it is | Stack |
 |---|---|---|
+| **[Debug Singh](https://github.com/dishantkkk/debug-singh)** 🦆 | A detective duck for your terminal. He reads your stack trace, finds the line that is yours and files an FIR against the bug, with a real fix. Works offline | JavaScript · Node.js |
 | **[SaaS CRM and Billing Platform](https://github.com/dishantkkk/gateway-service)** *(in progress)* | The foundation so far: config server, service discovery, API gateway with JWT auth, auth and user services. CRM and billing come next | Java 21 · Spring Boot 3 · Spring Cloud · Eureka · MySQL |
 | **[Task Management System](https://github.com/dishantkkk/task-management-backend)** ([UI](https://github.com/dishantkkk/task-management-ui)) | Production-style task app with JWT auth, email verification, admin panel, Kafka-Avro events, Redis + ShedLock scheduling, CI/CD and full observability | Spring Boot 3 · Kafka · Redis · React · Jenkins · K8s · Prometheus/Grafana/ELK |
 | **[Microservices E-commerce](https://github.com/dishantkkk/microservices-ecommerce)** | Product, order, inventory and notification services behind an API gateway, with Feign, Resilience4j circuit breaker, RabbitMQ events and Zipkin tracing | Spring Cloud · OAuth2 · MongoDB · MySQL · RabbitMQ · Zipkin |
