@@ -18,9 +18,9 @@
 
 ### 🧑‍💻 About me
 
-- 🏦 **Software Engineer 2 at JPMorganChase.** I own Java/Spring Boot services end to end on AWS EKS, and have shipped two internal products as the sole developer.
-- ⚡ I build REST APIs designed around 300–500 ms response times, event-driven systems on **Kafka**, and caching/scheduling with **Redis** and **ShedLock**.
-- 🤖 I build **AI agents for developers** that take over repetitive, multi-step work.
+- 🏦 **Software Engineer 2 at JPMorganChase.** I design, build and run backend services with Java and Spring Boot. What I build at work stays at work.
+- ⚡ In my own projects I play with event-driven systems on **Kafka**, and caching and scheduling with **Redis** and **ShedLock**.
+- 🤖 I'm deep into **AI agents**, mostly because I'd like a computer to do the boring parts.
 - ☁️ Previously at **Brillio**, where I led a migration of Kafka-based Java apps to **Azure AKS**, and at **Cognizant**.
 - 🎥 I make funny videos on what really happens when you tap Pay, Like or Order, on **[Dishant in Beta](https://www.youtube.com/channel/UCyECjAlrcWK0CksQx-8idmw)**.
 
@@ -83,3 +83,5 @@
 ---
 
 <p align="center">💬 Happy to talk about backend engineering, system design, Kafka or building with AI. Reach out on <a href="https://www.linkedin.com/in/dishantkkk">LinkedIn</a>.</p>
+
+<p align="center"><sub>Personal profile. Opinions are mine, not my employer's. The duck's opinions are his own.</sub></p>
